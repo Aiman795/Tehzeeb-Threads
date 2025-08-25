@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tahzeeb Threads - Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Tahzeeb Threads Logo" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                <a href="cart.html"><img src="shopping-cart.png" alt="Cart"></a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="shop-page">
+        <h2>Our Collection</h2>
+        <div class="filter-controls">
+            <label for="sort-by">Sort by:</label>
+            <select id="sort-by">
+                <option value="default">Default</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+            </select>
+            <label for="category">Category:</label>
+            <select id="category">
+                <option value="all">All</option>
+                <option value="kurta">Kurta</option>
+                <option value="dress">Dresses</option>
+                <option value="formal">Formal Wear</option>
+                <option value="casual">Casual Wear</option>
+            </select>
+        </div>
+        <div class="product-grid" id="product-grid">
+            <div class="product-card">
+                <img src="men1.webp" alt="Classic Men's Kurta">
+                <h3>Classic Men's Kurta</h3>
+                <p>Rs. 3,950</p>
+                <button class="add-to-cart-btn" data-id="1">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="clothes2.jpg" alt="Embroidered Lawn Suit">
+                <h3>Embroidered Lawn Suit</h3>
+                <p>Rs. 5,499</p>
+                <button class="add-to-cart-btn" data-id="2">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="kid1.webp" alt="Kids' Formal Frock">
+                <h3>Kids' Formal Frock</h3>
+                <p>Rs. 2,800</p>
+                <button class="add-to-cart-btn" data-id="3">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="men2.jpg" alt="Stylish Casual Shirt">
+                <h3>Urban Casual Shirt</h3>
+                <p>Rs. 2,500</p>
+                <button class="add-to-cart-btn" data-id="4">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="clothes1.webp" alt="Elegant Women's Gown">
+                <h3>Elegant Gown</h3>
+                <p>Rs. 8,500</p>
+                <button class="add-to-cart-btn" data-id="5">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="kid2.jpg" alt="Kids' Formal Dress">
+                <h3>Kid's Formal Dress</h3>
+                <p>Rs. 2,100</p>
+                <button class="add-to-cart-btn" data-id="6">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="men3.webp" alt="Men's Plaid Flannel Shirt">
+                <h3>Men's Plaid Flannel Shirt</h3>
+                <p>Rs. 2,900</p>
+                <button class="add-to-cart-btn" data-id="7">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="clothes3.jpeg" alt="Women's Floral Dress">
+                <h3>Bridal Dress</h3>
+                <p>Rs. 5,8000</p>
+                <button class="add-to-cart-btn" data-id="8">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="kid3.webp" alt="Kids' Casual Pants">
+                <h3>Kids' Shalwar Kameez</h3>
+                <p>Rs. 1,500</p>
+                <button class="add-to-cart-btn" data-id="9">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="men4.jfif" alt="Men's Denim Jacket">
+                <h3>Black kurta
+                </h3>
+                <p>Rs. 6,200</p>
+                <button class="add-to-cart-btn" data-id="10">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="women4.jfif" alt="Women's Maxi Dress">
+                <h3>Bohemian Maxi Dress</h3>
+                <p>Rs. 4,500</p>
+                <button class="add-to-cart-btn" data-id="11">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="kids4.jfif" alt="Kids' Casual Kurta">
+                <h3>Kids' Casual Kurta</h3>
+                <p>Rs. 2,200</p>
+                <button class="add-to-cart-btn" data-id="12">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section about-us">
+                <h3>About Us</h3>
+                <p>Tahzeeb Threads offers premium, stylish apparel for modern trends. We believe in quality and ethical fashion.</p>
+            </div>
+            <div class="footer-section quick-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h3>Contact Info</h3>
+                <p>Email: info@tahzeebthreads.com</p>
+                <p>Phone: +92 312 3456789</p>
+            </div>
+        </div>
+    </footer>
+    <script src="shop.js"></script>
+</body>
+</html>

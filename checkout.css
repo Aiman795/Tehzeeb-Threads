@@ -1,0 +1,106 @@
+/* ==================
+   Checkout Page Specific Styles
+   ================== */
+
+.checkout-page {
+    padding: 2rem 1rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.checkout-page h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.checkout-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-between;
+}
+
+.checkout-form-section, .order-summary-section {
+    flex: 1 1 45%;
+    padding: 2rem;
+    background-color: var(--accent-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+}
+
+.checkout-form-section h3, .order-summary-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.order-items-list {
+    margin-bottom: 2rem;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px dashed var(--accent-color);
+}
+
+.order-item:last-child {
+    border-bottom: none;
+}
+
+.order-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    margin-right: 1rem;
+}
+
+.order-item-details {
+    flex: 1;
+}
+
+.order-item-details p {
+    margin: 0;
+}
+
+.item-name {
+    font-weight: bold;
+    color: var(--text-color-light);
+}
+
+.item-price {
+    color: var(--primary-color);
+    font-size: 0.9rem;
+}
+
+.checkout-summary {
+    margin-top: 2rem;
+}
+
+.place-order-btn {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.place-order-btn:hover {
+    background-color: var(--button-hover-color);
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .checkout-container {
+        flex-direction: column;
+    }
+    .checkout-form-section, .order-summary-section {
+        flex: 1 1 100%;
+    }
+}

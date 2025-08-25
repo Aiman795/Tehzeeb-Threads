@@ -1,0 +1,411 @@
+/*
+ * Tahzeeb Threads Website Stylesheet
+ * * This file contains all the CSS for the e-commerce website,
+ * implementing a luxurious golden and black color scheme.
+ */
+
+/* ==================
+   Color Palette
+   ================== */
+:root {
+    --primary-color: #C0A06D; /* A deep, rich gold for accents and highlights */
+    --secondary-color: #1A1A1A; /* A subtle, off-black for backgrounds */
+    --text-color-light: #F0F0F0; /* Light text for readability on dark backgrounds */
+    --text-color-dark: #333333; /* Dark text for elements on light backgrounds if needed */
+    --accent-color: #2D2D2D; /* A slightly lighter black for content cards and subtle contrast */
+    --button-hover-color: #D4B48A; /* A slightly lighter gold for hover effects */
+}
+
+/* ==================
+   Base & Universal Styles
+   ================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif; /* Using a classic font for elegance */
+    background-color: var(--secondary-color);
+    color: var(--text-color-light);
+    line-height: 1.6;
+}
+
+main {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+/* ==================
+   Header & Navigation
+   ================== */
+.main-header {
+    background-color: var(--secondary-color);
+    border-bottom: 1px solid var(--accent-color);
+    padding: 1rem 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 1rem;
+}
+
+.logo .logo-img {
+    height: 100px;
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: var(--text-color-light);
+    font-size: 1.1rem;
+    position: relative;
+    padding: 0.5rem 0;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.cart-icon img {
+    height: 24px;
+    width: 24px;
+    /* This filter changes a black icon to a golden one */
+    filter: brightness(0) invert(1) hue-rotate(25deg) saturate(1) brightness(1.5) sepia(1);
+    transition: transform 0.3s ease;
+}
+
+.cart-icon img:hover {
+    transform: scale(1.1);
+}
+
+/* ==================
+   Hero Section
+   ================== */
+.hero-banner {
+    background: url('https://images.unsplash.com/photo-1543881944-ef2918809968?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.cta-button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.75rem 2rem;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--button-hover-color);
+}
+
+/* ==================
+   Featured & Product Grids
+   ================== */
+.featured-products h2, .shop-page h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background-color: var(--accent-color);
+    border: 1px solid var(--primary-color);
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+.product-card h3 {
+    font-size: 1.3rem;
+    color: var(--text-color-light);
+    margin-bottom: 0.5rem;
+}
+
+.product-card p {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.shop-button, .add-to-cart-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.6rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.shop-button:hover, .add-to-cart-btn:hover {
+    background-color: var(--button-hover-color);
+}
+
+/* ==================
+   Product Details Page
+   ================== */
+.product-details-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.product-image-gallery {
+    flex: 1 1 500px;
+}
+
+#main-product-img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--primary-color);
+}
+
+.product-info {
+    flex: 1 1 400px;
+}
+
+.product-info h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.product-price {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.product-description {
+    color: var(--text-color-light);
+    margin-bottom: 2rem;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.quantity-selector label {
+    font-size: 1.1rem;
+}
+
+.quantity-selector input {
+    width: 60px;
+    padding: 0.5rem;
+    background-color: var(--accent-color);
+    border: 1px solid var(--primary-color);
+    color: var(--text-color-light);
+    text-align: center;
+}
+
+/* ==================
+   Shopping Cart & Checkout
+   ================== */
+.cart-page h2, .checkout-page h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.cart-summary {
+    text-align: right;
+    margin-top: 2rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.cart-summary span {
+    color: var(--primary-color);
+}
+
+.checkout-btn {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.checkout-btn:hover {
+    background-color: var(--button-hover-color);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: var(--accent-color);
+    border: 1px solid var(--primary-color);
+    color: var(--text-color-light);
+}
+
+.place-order-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* ==================
+   Footer
+   ================== */
+.main-footer {
+    background-color: var(--secondary-color);
+    border-top: 1px solid var(--accent-color);
+    padding: 2rem 1rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 1.5rem;
+}
+
+.footer-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.footer-section a {
+    color: var(--text-color-light);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* ==================
+   Media Queries for Responsiveness
+   ================== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
